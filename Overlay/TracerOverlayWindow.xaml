@@ -1,0 +1,16 @@
+<Window x:Class="AstroneerTrainer.Overlay.TracerOverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:overlay="clr-namespace:AstroneerTrainer.Overlay"
+        Title="Astro Wand Tracer Overlay"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ShowActivated="False"
+        ResizeMode="NoResize"
+        Focusable="False"
+        IsHitTestVisible="False">
+    <overlay:TracerCanvas x:Name="CanvasSurface" />
+</Window>

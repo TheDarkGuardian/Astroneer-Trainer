@@ -1,0 +1,26 @@
+# Build results
+bin/
+obj/
+publish/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.pdb
+
+# Release archives & logs
+*.zip
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
